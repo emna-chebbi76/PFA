@@ -1,0 +1,416 @@
+.assignment-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  width: 100%;
+}
+
+.assignment-header {
+  margin-bottom: 32px;
+}
+
+.assignment-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px 0;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.assignment-header p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Résumé du projet */
+.project-summary {
+  margin-bottom: 32px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #5865f2;
+}
+
+.summary-card h3 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.summary-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.summary-row .label {
+  font-weight: 600;
+  color: #666;
+  font-size: 13px;
+}
+
+.summary-row .value {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* Formulaire */
+.assignment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.form-section {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h3 {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 14px;
+}
+
+/* Grille des chefs de projet */
+.managers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.manager-card {
+  background: #f8f9ff;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  min-height: 160px;
+}
+
+.manager-card:hover {
+  border-color: #5865f2;
+  background: #f5f7ff;
+  box-shadow: 0 2px 8px rgba(88, 101, 242, 0.1);
+  transform: translateY(-2px);
+}
+
+.manager-card.selected {
+  border-color: #5865f2;
+  background: #eef0ff;
+  box-shadow: 0 4px 12px rgba(88, 101, 242, 0.2);
+}
+
+.manager-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5865f2 0%, #4751d9 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+
+.manager-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+}
+
+.manager-info h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 600;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.manager-info p {
+  margin: 0;
+  font-size: 11px;
+  color: #666;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.2;
+}
+
+.email {
+  color: #5865f2;
+  font-size: 11px;
+}
+
+.checkmark {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #5865f2;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(88, 101, 242, 0.3);
+}
+
+/* Notes */
+.notes-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1a1a1a;
+  resize: vertical;
+  transition: border-color 0.2s ease;
+}
+
+.notes-textarea:focus {
+  outline: none;
+  border-color: #5865f2;
+  box-shadow: 0 0 0 3px rgba(88, 101, 242, 0.1);
+}
+
+/* Confirmation */
+.selected-manager-details {
+  background: #f0f4ff;
+  border-left: 4px solid #5865f2;
+  border-radius: 8px;
+  padding: 20px 24px;
+}
+
+.selected-manager-details h3 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.confirmation-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.confirmation-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5865f2 0%, #4751d9 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.confirmation-text {
+  flex: 1;
+}
+
+.confirmation-text p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.confirmation-text .sub-text {
+  color: #666;
+}
+
+.amount {
+  font-weight: 600;
+  color: #28a745;
+}
+
+/* Actions */
+.form-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+.btn-assign {
+  background: linear-gradient(90deg, #5865f2 0%, #4751d9 100%);
+  color: white;
+  min-width: 200px;
+}
+
+.btn-assign:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(88, 101, 242, 0.3);
+}
+
+.btn-assign:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .managers-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .assignment-container {
+    padding: 16px;
+  }
+
+  .assignment-header h1 {
+    font-size: 20px;
+  }
+
+  .managers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .manager-card {
+    padding: 12px;
+    min-height: 200px;
+  }
+
+  .manager-avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .manager-info h4 {
+    font-size: 13px;
+  }
+
+  .manager-info p {
+    font-size: 10px;
+  }
+
+  .email {
+    font-size: 9px;
+  }
+
+  .summary-content {
+    grid-template-columns: 1fr;
+  }
+
+  .confirmation-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .btn-assign {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .managers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .manager-card {
+    padding: 14px;
+    min-height: auto;
+  }
+
+  .manager-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .manager-info h4 {
+    font-size: 13px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .checkmark {
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+  }
+}

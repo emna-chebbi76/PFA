@@ -1,0 +1,391 @@
+.project-details {
+  padding: 0;
+}
+
+.details-section {
+  padding: 20px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.details-section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title-icon {
+  font-size: 18px;
+}
+
+/* General Info Grid */
+.info-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-label {
+  color: #666;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.info-value {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.info-value.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  border-left: 3px solid;
+}
+
+/* Summary Grid */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.summary-item {
+  background-color: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #4a90e2;
+}
+
+.summary-item-label {
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.summary-item-value {
+  color: #1a1a1a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.summary-item-value.amount {
+  color: #28a745;
+}
+
+/* Articles Table */
+.articles-wrapper {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.articles-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.articles-table thead {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.articles-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 11px;
+}
+
+.articles-table tbody tr {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.articles-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.articles-table td {
+  padding: 12px;
+  color: #666;
+}
+
+.articles-table td.align-right {
+  text-align: right;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Manager Badge Detail */
+.manager-badge-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background-color: #f0f4ff;
+  border: 1px solid #e0e4ff;
+  border-radius: 6px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.manager-avatar-detail {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5865f2 0%, #4751d9 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.unassigned-detail {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #856404;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Info Item Styling */
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-item label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-item p {
+  margin: 0;
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Status Badge Detail */
+.status-badge-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  line-height: 1;
+}
+
+.status-icon {
+  font-size: 14px;
+}
+
+.project-id-detail {
+  margin: 0;
+  color: #5865f2;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Comments Section */
+.comments-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.comments-section label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.comments-box {
+  background-color: #f8f9ff;
+  border: 1px solid #e0e4ff;
+  border-left: 4px solid #5865f2;
+  border-radius: 6px;
+  padding: 14px;
+  line-height: 1.6;
+}
+
+.comments-box p {
+  margin: 0;
+  color: #1a1a1a;
+  font-size: 14px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Summary Detail */
+.summary-detail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.summary-item {
+  background-color: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #5865f2;
+}
+
+.summary-label {
+  display: block;
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.summary-value {
+  display: block;
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Articles Table Wrapper */
+.articles-table-wrapper {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.details-table thead {
+  background-color: #f5f6f7;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.details-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 11px;
+}
+
+.details-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.details-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.details-table td {
+  padding: 12px 16px;
+  color: #666;
+  font-size: 13px;
+}
+
+.col-id {
+  font-weight: 600;
+  color: #5865f2;
+  width: 60px;
+}
+
+.col-name {
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.col-qty {
+  text-align: center;
+  width: 100px;
+}
+
+.col-price {
+  text-align: right;
+  width: 120px;
+}
+
+.col-subtotal {
+  text-align: right;
+  width: 120px;
+  font-weight: 600;
+  color: #28a745;
+}
+
+/* Empty Articles */
+.empty-articles {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  color: #666;
+}
+
+.empty-articles p {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .articles-table {
+    font-size: 12px;
+  }
+
+  .articles-table th,
+  .articles-table td {
+    padding: 8px;
+  }
+}
